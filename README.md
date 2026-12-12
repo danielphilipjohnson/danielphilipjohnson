@@ -31,6 +31,12 @@ My current direction is AI engineering: taking the product judgement from senior
 - **[Zeitstand](https://github.com/danielphilipjohnson/Zeitstand)**: a small state-history library for Zustand (undo/redo with a constant-time ring buffer).
 - **[danielphilipjohnson.com](https://www.danielphilipjohnson.com/)** ([portfolio-zen](https://github.com/danielphilipjohnson/portfolio-zen)): my site and writing on frontend architecture, performance, and AI-assisted engineering.
 
+## Writing
+
+- **[The Era of AI Won't Reward Better Prompts, It'll Reward Better Judgement](https://danielphilipjohnson.com/blog/the-era-of-ai-wont-reward-better-prompts-ill-reward-better-judgement)**: why engineering judgement, not prompt tricks, is the skill that compounds.
+- **[Pagination Is a Frontend System Design Problem](https://danielphilipjohnson.com/blog/pagination-is-a-frontend-system-design-problem)**: cursors, caching, and the architecture hiding inside a simple list.
+- **[Secure AI System Design: LLM Prompt Injection](https://danielphilipjohnson.com/blog/secure-ai-system-design-llm-prompt-injection)**: treating prompt injection as a systems problem, not a wording problem.
+
 ## How I think about AI work
 
 - Don't fine-tune a fact. Facts belong in retrieval; behaviour belongs in the prompt; weights are for what has stopped changing.
