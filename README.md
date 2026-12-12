@@ -10,128 +10,58 @@
 <a class="header-badge" target="_blank" href="https://twitter.com/danielp_johnson">
   <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/danielp_johnson?style=social">
   </a>
-  
   <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/daniel-philip-johnson/">
   <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
   </a>
- <img src="https://komarev.com/ghpvc/?username=laylamassey&label=Profile%20views&color=0e75b6&style=flat" alt="laylamassey" /> 
-
 </p>
 
-# **Daniel Philip Johnson 🚀**  
-🌍 **Full-Stack Engineer | PHP | Golang | TypeScript | React | Next.js | Nuxt.js**  
-💼 **From Startups → Agencies → Massive E-Commerce → Fintech**  
+# Daniel Philip Johnson
 
+**Senior Frontend Engineer moving into AI Engineering** · React · TypeScript · Next.js · LLM applications
+Truro, Cornwall, UK (remote-first)
 
----
+I build calm, high-performance web software, most recently in fintech, where the work has meant mortgage and CRM platforms, design systems, accessibility, and performance budgets that actually get enforced in CI.
 
-## **Hi 👋 I'm Daniel✨**  
-👨‍💻 **Full-Stack Engineer | PHP | Golang | TypeScript | React | Next.js | Nuxt.js**  
-🏠 **Remote Developer | Based in Cornwall, UK**  
+My current direction is AI engineering: taking the product judgement from senior frontend work and applying it to LLM systems: retrieval, evaluation, fine-tuning, and agents that fail safely. I completed the LLM Engineering Core Track (RAG, QLoRA fine-tuning, agents) in December 2026 and I'm now building in public.
 
-I am a **Full-Stack Engineer with 5+ years of experience**, transitioning from **startups → agencies → large-scale e-commerce → fintech**. Currently, I work in **fintech**, focusing on **scalable, high-performance systems**. My journey has taken me from **greenfield startups** to **enterprise-level applications**, always striving to build impactful software that brings real value to users.  
+## Currently building
 
-🚀 I love building **web applications**, architecting **backend systems**, and optimizing performance with **PHP, Golang, TypeScript, React, Next.js, and Nuxt.js**.  
+- **[React → Leptos translator](https://github.com/danielphilipjohnson/react-to-leptos-training)**: can a fine-tuned small model convert React components to Rust/Leptos? 100 handwritten pairs, a frozen held-out set, compile-and-behaviour grading, and honest negative results. Prompt-only best so far: 9/20. RAG and QLoRA rounds next.
+- **[Flight Booking Agent](https://github.com/danielphilipjohnson/Flight-booking-agent)**: an AI/RAG demo built around transactional integrity: what happens when an agent fails mid-booking.
+- **[Zeitstand](https://github.com/danielphilipjohnson/Zeitstand)**: a small state-history library for Zustand (undo/redo with a constant-time ring buffer).
+- **[danielphilipjohnson.com](https://www.danielphilipjohnson.com/)** ([portfolio-zen](https://github.com/danielphilipjohnson/portfolio-zen)): my site and writing on frontend architecture, performance, and AI-assisted engineering.
 
-🎯 In my **free time**, I maintain **Vue-based frameworks**, contribute to **open-source projects**, and help **aspiring developers land their first job in tech**. I’m always looking to collaborate on **React, Next.js, and backend projects**.  
+## How I think about AI work
 
----
+- Don't fine-tune a fact. Facts belong in retrieval; behaviour belongs in the prompt; weights are for what has stopped changing.
+- Evaluate before you escalate. A fixed golden set and one change at a time beat vibes.
+- The prompt is not the product. The referee (tests, graders, guardrails) is.
 
-## **💡 Quick Facts About Me**
-- 📌 **Location:** Cornwall, UK 🏴  
-- 🎓 **Education:** BSc Psychology | University of Plymouth 🏫  
-- 🥼 **Psychologist turned Full-Stack Engineer** 🖥️  
-- ❤️ **Tech Enthusiast:** Linux, React, GraphQL, DevOps  
-- 🖥️ **OS of Choice:** KDE + Kubuntu & Arch Linux  
-- 🔭 **Side Project:** Building **Linux from scratch** for fun 🛠️  
-- ⚡ **Fun Fact:** I started coding in **Basic on a Commodore 64 (CBM 64)** but didn’t own a personal computer until **Windows Vista (2008)**!  
+## Stack
 
----
+**Frontend**: React, Next.js, TypeScript, TanStack Query, Zustand, Tailwind CSS, Storybook, WCAG accessibility
+**AI**: Python, RAG, QLoRA/PEFT, LLM evaluation, agents & MCP
+**Data & infra**: Node.js, PostgreSQL, AWS, Docker, GitHub Actions
 
-## 🌎 **Find Me Online**  
-📢 **Connect & Collaborate:**  
-- 💼 [LinkedIn](https://www.linkedin.com/in/daniel-philip-johnson/)  
-- 🐦 [Twitter](https://twitter.com/danielp_johnson)  
-- 🎨 [CodePen](https://codepen.io/danielphilipjohnson/)  
-- 📺 [YouTube (Coming Soon!)](https://www.youtube.com/)
-- [Website](https://danielphilipjohnson.com/)
+Also worked with: Vue/Nuxt, Rust, Go, PHP, BigCommerce, Shopify.
 
----
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 
-## 🔥 **What I'm Currently Working On**  
-- 🦀 **Building Rust microservices** with **Axum** to explore **high-performance backends**  
-- 🌐 **Rebuilding my personal website** with a modern **tech stack**  
-- 🛍️ **E-commerce Amazon search project** – improving search & filtering for large datasets  
-- 🗳️ **Poll widget** – lightweight and embeddable polling system for web apps  
-- 📦 **Contributing to open-source projects** in the **Vue/Nuxt ecosystem**  
-- 🏗️ **Diving deeper into Server Components, Signals, and Server Islands**  
+## Background
 
----
+BSc Psychology, University of Plymouth. Understanding how people think turned out to be the part of engineering I use most. First code typed into a Commodore 64; came to development through React and never stopped.
 
-## 🚀 **Featured Projects**  
+## Connect
 
-### 📂 **File Upload Microservice**  
-🛠️ **Stack:** Rust, Axum, Tokio, Tower, Redis, JWT, Serde, Tracing  
-📄 **Description:** A **high-performance file upload microservice** that processes **files in-memory**, returns **metadata as JSON**, and ensures **scalability & security**.  
+- [LinkedIn](https://www.linkedin.com/in/daniel-philip-johnson/)
+- [Website & writing](https://www.danielphilipjohnson.com/)
 
----
-
-### 🌍 **WhoAmI Microservice**   
-🛠️ **Stack:** Rust, Axum, Hyper, Tower, Serde, Tokio  
-📄 **Description:** A **Rust-based API** that extracts **IP address, preferred language, and browser details** from HTTP headers and returns structured JSON data.  
-
----
-
-### ⏳ **Timestamp Microservice**  
-🔗 [**Repository**](https://github.com/danielphilipjohnson/rust-timestamp-api)  
-🛠️ **Stack:** Rust, Actix-Web, Chrono, Chrono-TZ, Serde  
-📄 **Description:** A **lightweight Rust API** for **timestamp conversion, timezone handling, and weekday extraction**.  
-
----
-
-### 🔗 **URL Shortener Microservice**  
-🛠️ **Stack:** Rust, Axum, Actix-Web, MongoDB, Base62, Tokio, Serde  
-📄 **Description:** A **fast and scalable URL shortener API** that generates **short URLs**, stores them in **MongoDB**, and provides **instant redirection**.  
-
----
-
-### 📌 **Ticket Manager API**  
-🛠️ **Stack:** Rust, Axum, Diesel, PostgreSQL, Tokio, Serde, Docker  
-📄 **Description:** A **lightweight project & issue tracking API** offering **CRUD operations, real-time updates, and structured data storage**.  
-
----
-
-###  🏋️ Exercise Tracker API
-🛠️ **Stack:**: Rust, Axum, PostgreSQL, Diesel, JWT, TOTP, Redis, Docker
-📄 **Description:**: A secure and scalable **exercise tracking** API built with **Rust**. It allows users to log workouts, track exercise history, and **filter logs by date**. Features include **authentication (JWT & MFA)**, **pagination**, and **performance optimizations**.
-
----
-
-## 🚀 **Tech Stack**  
-💡 These are the technologies I work with regularly across **frontend, backend, DevOps, and databases**.  
-
-### **💻 Languages**  
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-
-### **🌍 Frontend**  
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)  
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)  
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00C58E?style=for-the-badge&logo=nuxt.js&logoColor=white)  
-
-### **🛠 Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)  
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)  
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)  
-
----
-
-💡 **Want to collaborate? Have a question?**  
-📩 **[Connect on LinkedIn](https://www.linkedin.com/in/daniel-philip-johnson/)** or **[Twitter](https://twitter.com/danielp_johnson)**! 🚀  
-
----
+Open to senior frontend, Tech Lead, and AI engineering roles.
 
 ## Languages I use
 
